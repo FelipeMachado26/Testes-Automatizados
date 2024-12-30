@@ -7,4 +7,4 @@ function sub (numero1,numero3){
     return numero1 - numero3
 }
 
-module.exports = sub
+module.exports = soma
