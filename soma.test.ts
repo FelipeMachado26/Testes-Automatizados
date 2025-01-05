@@ -1,9 +1,9 @@
-import {soma,sub} from './soma'
+import {soma} from './soma'
 
 
 describe('Grupos de testes', ()=>{
 
-    test('Deve Verificar o resultado  incorretos de uma soma ',()=>{
+    test('Deve Verificar o resultado  corretos de uma soma ',()=>{
         expect(soma(10,5)).toBeCloseTo(15)
     })
 
