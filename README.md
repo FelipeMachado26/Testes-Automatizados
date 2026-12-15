@@ -4,11 +4,11 @@ Projeto de estudo de **testes automatizados** com **Jest** e **TypeScript**. Tes
 
 ## O que é testado
 
-Funções de operações matemáticas, cada uma com seu arquivo de teste correspondente:
+Funções de operações matemáticas, cada uma com seu arquivo de teste correspondente (na raiz do projeto):
 
-- `soma` — `src/soma.ts` e `src/soma.test.ts`
-- `multiplicacao` — `src/multiplicacao.ts` e `src/multiplicacao.test.ts`
-- `divisao` — `src/divisao.ts` e `src/divisao.test.ts`
+- `soma` — `soma.ts` e `soma.test.ts`
+- `multiplicacao` — `multiplicacao.ts` e `multiplicacao.test.ts`
+- `divisao` — `divisao.ts` e `divisao.test.ts`
 
 ## Tecnologias
 
